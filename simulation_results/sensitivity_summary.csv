@@ -1,0 +1,10 @@
+parameter,method,stability_coefficient,mean_mean_GIS,sd_mean_GIS,interpretation
+sigma,raw_logFC,0.532517,0.721441,0.38418,Moderately sensitive: GIS varies notably with sigma
+sigma,DESeq2,1.04598,0.267632,0.279937,Highly sensitive: GIS strongly depends on sigma choice
+sigma,Gamma,0.886218,0.20473,0.181435,Highly sensitive: GIS strongly depends on sigma choice
+n_perturb,raw_logFC,0.104546,0.448485,0.046887,Highly stable: GIS converges quickly with few perturbations
+n_perturb,DESeq2,0.067901,0.067769,0.004602,Highly stable: GIS converges quickly with few perturbations
+n_perturb,Gamma,0.082088,0.052957,0.004347,Highly stable: GIS converges quickly with few perturbations
+n_genes,raw_logFC,0.380272,0.733674,0.278996,Moderately stable: GIS ranking mildly affected by set size
+n_genes,DESeq2,0.318226,0.091666,0.029171,Moderately stable: GIS ranking mildly affected by set size
+n_genes,Gamma,0.604803,0.112354,0.067952,Highly sensitive: GIS ranking strongly depends on set size

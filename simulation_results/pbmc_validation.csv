@@ -1,0 +1,7 @@
+method,GIS,GIS_raw_rank_sd,dataset,n_cells,n_donors,note
+raw,0.8560695640696719,3706.6428234584005,GSE96583 (PBMC),13999,8,"IFN-beta stimulated vs control, pseudo-bulk, 16 samples; SIMULATED data"
+deseq2,0.24783889308739934,1073.1023423716972,GSE96583 (PBMC),13999,8,"IFN-beta stimulated vs control, pseudo-bulk, 16 samples; SIMULATED data"
+gamma,2.4106303711369424e-07,0.0010437639813647664,GSE96583 (PBMC),13999,8,"IFN-beta stimulated vs control, pseudo-bulk, 16 samples; SIMULATED data"
+raw,,27.94,GSE77288 (iPSC),564,1,Reference values from Supplementary Table 1 (raw rank SD)
+DESeq2,,19.77,GSE77288 (iPSC),564,1,Reference values from Supplementary Table 1 (raw rank SD)
+Gamma,,0.0,GSE77288 (iPSC),564,1,Reference values from Supplementary Table 1 (raw rank SD)
