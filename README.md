@@ -55,7 +55,7 @@ GaugeRNA-paper/
 
 ### Datasets
 All datasets are publicly available:
-- SEQC/MAQC-III: GEO accession GSE47792
+- SEQC/MAQC-III: [GEO accession GSE47774](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE47774) (34,335 genes across 160 UHR and HBR libraries in the revised analysis).
 - GSE77288: iPSC single-cell RNA-seq
 - GSE96583: PBMC single-cell RNA-seq
 - TCGA BRCA: https://portal.gdc.cancer.gov
@@ -63,13 +63,26 @@ All datasets are publicly available:
 
 ## Reproducibility
 
-All analyses use a fixed random seed (42). To reproduce:
+The revised manuscript uses analysis-specific seeds, as documented in Supplementary Table 9.
+
+| Analysis | Seed |
+| --- | --- |
+| SEQC variance decomposition and fitted sample offsets (Figure 2A–B) | None (deterministic) |
+| SEQC perturbations, four-arm ablation, draw-count sensitivity, and comparison of perturbation distributions | `456` |
+| SEQC split-sample analysis | `2024` for sample allocation, `456` for perturbations |
+| SEQC bootstrap | `2026` |
+| SEQC nested library subsets (Figure 4C) | `20261210` for library ordering, `456` for perturbations |
+| Five simulation scenarios (Figure 5 and Supplementary Figures 6–9) | `20261210` |
+| GSE77288 two-line comparison and replicate-sensitivity analysis | `42` for perturbations, `7` for permutations |
+| GSE77288 archived ComBat comparison | `42` |
+
+The commands below run examples from this repository. For the revised figure and benchmark calculations, use the scripts and inputs listed in Supplementary Table 9 of the revision.
 
 ```r
 # Install GaugeRNA
 devtools::install_github("huang662/GaugeRNA")
 
-# Run simulations
+# Run example scripts
 source("scripts/01_simulation_framework.R")
 source("scripts/02_gis_computation.R")
 # ... etc.
